@@ -6,7 +6,7 @@ Project is a cutting-edge React project designed to revolutionize [brief descrip
 
 ## Requirements
 
-[Requirements](requirements.md)
+[Requirements](Requirements)
 
 ## Features
 
