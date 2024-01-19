@@ -31,4 +31,5 @@ MyAwesomeApp is a cutting-edge React project designed to revolutionize [brief de
 
    - The project follows a modular architecture, promoting component-based development for improved maintainability and reusability.
 
-### 2. State-of
+### 2. State-of-the-art
+...
