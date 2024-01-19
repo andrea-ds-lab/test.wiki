@@ -1,8 +1,8 @@
-# MyAwesomeApp: React Project Overview
+# Project overview
 
 ## Introduction
 
-MyAwesomeApp is a cutting-edge React project designed to revolutionize [brief description of the project's domain or purpose]. With a focus on modern development practices, scalability, and an intuitive user interface, this project aims to provide a seamless user experience.
+Project is a cutting-edge React project designed to revolutionize [brief description of the project's domain or purpose]. With a focus on modern development practices, scalability, and an intuitive user interface, this project aims to provide a seamless user experience.
 
 ## Features
 
@@ -29,7 +29,7 @@ MyAwesomeApp is a cutting-edge React project designed to revolutionize [brief de
 ## Project Structure
 
 ```bash
-MyAwesomeApp/
+Project/
 |-- src/
 |   |-- components/
 |   |   |-- Header/
