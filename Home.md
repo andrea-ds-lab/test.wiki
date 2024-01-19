@@ -4,6 +4,10 @@
 
 Project is a cutting-edge React project designed to revolutionize [brief description of the project's domain or purpose]. With a focus on modern development practices, scalability, and an intuitive user interface, this project aims to provide a seamless user experience.
 
+## Requirements
+
+[Requirements](requirements.md)
+
 ## Features
 
 ### 1. **Modular Architecture**
